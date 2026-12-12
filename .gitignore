@@ -1,0 +1,6 @@
+# Dependencies
+node_modules/
+
+# WXT build output & generated types
+.output/
+.wxt/
