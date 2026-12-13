@@ -1,0 +1,26 @@
+conceptType,conceptUri,skillType,reuseLevel,preferredLabel,altLabels,hiddenLabels,status,modifiedDate,scopeNote,definition,inScheme,description
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7,knowledge,sector-specific,JavaScript,"JavaScript 1.7
+Escript
+CSJS
+Server-side JavaScript
+Mocha
+Client-side JavaScript
+JavaScripts",,released,2023-01-25T13:11:10.000Z,,,http://data.europa.eu/esco/concept-scheme/skills,"The techniques and principles of software development, such as analysis, algorithms, coding, testing and compiling of programming paradigms in JavaScript."
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/aaaa,knowledge,sector-specific,Python (computer programming),"Python
+Python programming",,released,2023-01-25T13:11:10.000Z,,,http://data.europa.eu/esco/concept-scheme/skills,"Techniques of software development in Python."
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/bbbb,skill/competence,transversal,"work in teams","teamwork
+work in a team
+work as part of a team",,released,2023-01-25T13:11:10.000Z,,,http://data.europa.eu/esco/concept-scheme/skills,"Work confidently within a group, ""each doing their part"" in the service of the whole."
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/cccc,skill/competence,cross-sector,negotiate sales contracts,"negotiate sale contracts
+negotiate sales agreements",,released,2023-01-25T13:11:10.000Z,,,http://data.europa.eu/esco/concept-scheme/skills,"Come to an agreement between commercial partners."
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/dddd,knowledge,cross-sector,design,"design principles",,released,2023-01-25T13:11:10.000Z,,,http://data.europa.eu/esco/concept-scheme/skills,"Generic design."
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/eeee,skill/competence,occupation-specific,adapt the design of vehicles to meet changing safety regulations,,,released,2023-01-25T13:11:10.000Z,,,http://data.europa.eu/esco/concept-scheme/skills,"Too long to ever appear verbatim."
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/ffff,knowledge,sector-specific,Kubernetes,"K8s
+container orchestration with Kubernetes",,released,2023-01-25T13:11:10.000Z,,,http://data.europa.eu/esco/concept-scheme/skills,"Container orchestration."
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/gggg,knowledge,sector-specific,obsolete skill,,,obsolete,2020-01-01T00:00:00.000Z,,,http://data.europa.eu/esco/concept-scheme/skills,"Not released."
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/hhhh,knowledge,cross-sector,stakeholder management,"stakeholder relations
+managing stakeholders",,released,2023-01-25T13:11:10.000Z,,,http://data.europa.eu/esco/concept-scheme/skills,"Managing relations with stakeholders."
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/iiii,knowledge,sector-specific,TypeScript,"TS
+TypeScript language",,released,2023-01-25T13:11:10.000Z,,,http://data.europa.eu/esco/concept-scheme/skills,"Programming in TypeScript."
+KnowledgeSkillCompetence,http://data.europa.eu/esco/skill/jjjj,knowledge,sector-specific,product roadmap planning,"product roadmaps
+roadmap planning",,released,2023-01-25T13:11:10.000Z,,,http://data.europa.eu/esco/concept-scheme/skills,"Planning product roadmaps."

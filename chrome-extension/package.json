@@ -11,12 +11,21 @@
     "build:firefox": "wxt build -b firefox",
     "zip": "wxt zip",
     "zip:firefox": "wxt zip -b firefox",
-    "postinstall": "wxt prepare"
+    "postinstall": "wxt prepare",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "import:esco": "node scripts/import-esco.ts",
+    "build:word-stats": "node scripts/build-word-stats.ts"
   },
   "devDependencies": {
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@wxt-dev/module-react": "^1.2.2",
+    "jsdom": "^31.2.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
     "wxt": "^0.21.5"
   },
   "dependencies": {
