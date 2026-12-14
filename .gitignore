@@ -4,3 +4,9 @@ node_modules/
 # WXT build output & generated types
 .output/
 .wxt/
+
+# Users should import and generate skills data themselves
+data/
+src/data/
+
+.DS_Store
